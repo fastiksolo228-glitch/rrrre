@@ -1,6 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from typing import List
-from .schemas import Aircraft, AircraftCreate
+from app.schemas import Aircraft, AircraftCreate
 from uuid import uuid4
 
 app = FastAPI(title="Военные самолёты API")
